@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'poppins';
+}
+body{
+    background-color:#f5f7fb;
+    color:#333;;
+}
+header{
+width: 100%;
+padding:auto;
+align-items: center;
+display:flex;
+justify-content: flex-end;
+background: transparent;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap:8vh;
+}
+nav a{
+    margin:0px 15px;
+    text-decoration: none;
+    font-weight: 50px;
+    color:black;
+}
+
+nav a:hover{
+    color:#4a6cf7;
+}
+
+.Mine{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:50px ;
+    margin-top: 40px;
+}
+.leftside{
+    width: 50%;
+}
+.leftside h3{
+    color:blueviolet;
+    font-size:21px;
+    margin-bottom: 12px;
+}
+.leftside h1 span{
+    color:blueviolet;
+    font-size:30px;
+    margin-bottom: 12px;
+}
+.leftside p{
+    font-size: 15px;
+    color:black;
+    line-height:2;
+    margin-bottom: 10px;
+}
+.hire{
+    background-color: blueviolet;
+    color:blanchedalmond;
+    border-radius: 30px;
+    padding: 10px;
+    font-size: 15px;
+}
+.hire:hover{
+    color:white;
+}
+.rightside{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right:27vh;
+}
+.rightside img{
+    width:250px;
+    height:250px;
+    border-radius: 50%;
+    object-fit:cover; 
+}
+@media(max-width:900px){
+
+.Mine{
+    flex-direction:column;
+    text-align:center;
+    gap:40px;
+}
+
+}
+.skillssection{
+    background-color:rgb(243, 242, 242);
+    box-shadow: rgb(72, 71, 71);
+    position: fixed;
+    line-height: 6vh;
+    overflow: hidden;
+    width: 16vh;
+    max-height: 0;
+    transition: max-height 0.6s ease;
+    margin-top:3.5vh;
+    margin-right:61vh;
+}
+.footer p{
+    margin-left:5vh;
+    font-size: 3vh;
+    font-weight: 100;
+    color: blueviolet;
+}
+.footerlinks{
+    margin-left: 5vh;
+}
+.footerlinks a{
+    text-decoration: none;
+    font-size:3vh;
+    color: black;
+    letter-spacing:0.7vh;
+}
+.footerlinks a:hover{
+    color: #4a6cf7;
+}
